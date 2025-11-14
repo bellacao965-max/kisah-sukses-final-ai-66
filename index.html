@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Kisah Sukses — Mentor AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap">
+    <h1>Kisah Sukses — Mentor AI</h1>
+    <p class="sub">Kisah inspiratif, ringkasan pelajaran, dan saran praktis.</p>
+  </div>
+</header>
+
+<main class="wrap main">
+  <section class="card">
+    <h2>Masukkan teks atau cerita</h2>
+    <textarea id="userText" placeholder="Tulis kisah atau paste teks di sini..." rows="6"></textarea>
+    <div class="controls">
+      <label>Temperature:
+        <input id="temp" type="range" min="0" max="1" step="0.1" value="0.6">
+      </label>
+      <button id="sendBtn" class="primary">Minta Ringkasan & Saran</button>
+    </div>
+    <div id="result" class="result" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap"><small>© 2025 — Kisah Sukses AI</small></div>
+</footer>
+
+<script src="ai.js"></script>
+</body>
+</html>
